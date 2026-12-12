@@ -1,0 +1,3426 @@
+[
+ {
+  "id": "microsoft/microsoft-decision-1.1",
+  "price_in": "0.000000042",
+  "ctx": 32768,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9999072014121175
+    },
+    "usage": {
+     "input_tokens": 64,
+     "output_tokens": 1,
+     "cost": 2.688e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.688e-06,
+      "upstream_inference_prompt_cost": 2.688e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9984848132186586,
+      "property": 0.00023612289764180777,
+      "religion": 0.0012790638836997555
+     },
+     "confidence": 0.9977272198279878
+    },
+    "usage": {
+     "input_tokens": 64,
+     "output_tokens": 1,
+     "cost": 2.688e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.688e-06,
+      "upstream_inference_prompt_cost": 2.688e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.75772089307499,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.005920722396890604,
+      "1": 0.23043766213122896,
+      "2": 0.7636416154718805
+     },
+     "confidence": 0.6454624232078208
+    },
+    "usage": {
+     "input_tokens": 54,
+     "output_tokens": 1,
+     "cost": 2.268e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.268e-06,
+      "upstream_inference_prompt_cost": 2.268e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model microsoft/microsoft-decision-1.1   (add --native for native choice/score)"
+ },
+ {
+  "id": "liquid/d1.2-ultra",
+  "price_in": "0.000000042",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9900841502775646
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 2.898e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.898e-06,
+      "upstream_inference_prompt_cost": 2.898e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9930399897318484,
+      "property": 0.0030731812695392953,
+      "religion": 0.003886828998612235
+     },
+     "confidence": 0.9895599845977725
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 2.94e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.94e-06,
+      "upstream_inference_prompt_cost": 2.94e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8260942644422622,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.016284924947842373,
+      "1": 0.14133588566205318,
+      "2": 0.8423791893901045
+     },
+     "confidence": 0.7391413966633931
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 2.898e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.898e-06,
+      "upstream_inference_prompt_cost": 2.898e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model liquid/d1.2-ultra   (add --native for native choice/score)"
+ },
+ {
+  "id": "liquid/d1.2",
+  "price_in": "0.00000002",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9923930491737625
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9940054417528382,
+      "property": 0.002929066992882944,
+      "religion": 0.003065491254278839
+     },
+     "confidence": 0.9910081626292573
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 1.4e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4e-06,
+      "upstream_inference_prompt_cost": 1.4e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6963882929787535,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.03000671702262987,
+      "1": 0.24359827297598674,
+      "2": 0.7263950100013834
+     },
+     "confidence": 0.5445824394681302
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model liquid/d1.2   (add --native for native choice/score)"
+ },
+ {
+  "id": "heygen/heygen-decision-1-turbo",
+  "price_in": "0.00000009",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9859363760818385
+    },
+    "usage": {
+     "input_tokens": 120,
+     "output_tokens": 0,
+     "cost": 1.08e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.08e-05,
+      "upstream_inference_prompt_cost": 1.08e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9969041352242975,
+      "property": 0.0006247864460669046,
+      "religion": 0.0024710783296354867
+     },
+     "confidence": 0.9953562028364463
+    },
+    "usage": {
+     "input_tokens": 126,
+     "output_tokens": 0,
+     "cost": 1.134e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.134e-05,
+      "upstream_inference_prompt_cost": 1.134e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8956344227231101,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.010061373640432145,
+      "1": 0.08424282999602595,
+      "2": 0.905695796363542
+     },
+     "confidence": 0.8434516340846646
+    },
+    "usage": {
+     "input_tokens": 143,
+     "output_tokens": 0,
+     "cost": 1.287e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.287e-05,
+      "upstream_inference_prompt_cost": 1.287e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model heygen/heygen-decision-1-turbo   (add --native for native choice/score)"
+ },
+ {
+  "id": "heygen/heygen-decision-1",
+  "price_in": "0.00000014",
+  "ctx": 131072,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9975273771856354
+    },
+    "usage": {
+     "input_tokens": 120,
+     "output_tokens": 0,
+     "cost": 1.68e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.68e-05,
+      "upstream_inference_prompt_cost": 1.68e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9993590236122937,
+      "property": 0.00037988522256693537,
+      "religion": 0.0002610911651393165
+     },
+     "confidence": 0.9990385354184403
+    },
+    "usage": {
+     "input_tokens": 126,
+     "output_tokens": 0,
+     "cost": 1.764e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.764e-05,
+      "upstream_inference_prompt_cost": 1.764e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.9016174751631236,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0069368987647357465,
+      "1": 0.08450872730740462,
+      "2": 0.9085543739278595
+     },
+     "confidence": 0.8524262127446858
+    },
+    "usage": {
+     "input_tokens": 143,
+     "output_tokens": 0,
+     "cost": 2.002e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.002e-05,
+      "upstream_inference_prompt_cost": 2.002e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model heygen/heygen-decision-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "perplexity/pplx-decider-flash-v1.3:free",
+  "price_in": "0",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9903828753103332
+    },
+    "usage": {
+     "input_tokens": 99,
+     "output_tokens": 1,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9982752255159416,
+      "property": 0.0007831259459299138,
+      "religion": 0.00094164853812841
+     },
+     "confidence": 0.9974128382739123
+    },
+    "usage": {
+     "input_tokens": 105,
+     "output_tokens": 1,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6893095205975694,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0458391232843024,
+      "1": 0.21901223283382598,
+      "2": 0.7351486438818717
+     },
+     "confidence": 0.6893095205975692
+    },
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 1,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model perplexity/pplx-decider-flash-v1.3:free   (add --native for native choice/score)"
+ },
+ {
+  "id": "perplexity/pplx-decider-v1.3:free",
+  "price_in": "0",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9942707314274113
+    },
+    "usage": {
+     "input_tokens": 99,
+     "output_tokens": 1,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9975494539167161,
+      "property": 0.0009349738239829698,
+      "religion": 0.0015155722593009299
+     },
+     "confidence": 0.996324180875074
+    },
+    "usage": {
+     "input_tokens": 105,
+     "output_tokens": 1,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.7805876626681485,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.023826035067078772,
+      "1": 0.171760267197694,
+      "2": 0.8044136977352272
+     },
+     "confidence": 0.7805876626681485
+    },
+    "usage": {
+     "input_tokens": 95,
+     "output_tokens": 1,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model perplexity/pplx-decider-v1.3:free   (add --native for native choice/score)"
+ },
+ {
+  "id": "google/gemini-decision-1",
+  "price_in": "0.0000001",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9703856083545873,
+     "confidence": 0.9703856083545873
+    },
+    "usage": {
+     "input_tokens": 143,
+     "output_tokens": 0,
+     "cost": 1.43e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.43e-05,
+      "upstream_inference_prompt_cost": 1.43e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9984262988398036,
+      "property": 0.0005984161340029038,
+      "religion": 0.0009752850261934776
+     },
+     "confidence": 0.9984262988398036
+    },
+    "usage": {
+     "input_tokens": 123,
+     "output_tokens": 0,
+     "cost": 1.23e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.23e-05,
+      "upstream_inference_prompt_cost": 1.23e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6129912420364847,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.017699722196820006,
+      "1": 0.35160931356987546,
+      "2": 0.6306909642333046
+     },
+     "confidence": 0.6306909642333046
+    },
+    "usage": {
+     "input_tokens": 121,
+     "output_tokens": 0,
+     "cost": 1.21e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.21e-05,
+      "upstream_inference_prompt_cost": 1.21e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model google/gemini-decision-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "nace-ai/drex-max-finance",
+  "price_in": "0.00000006",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9824319097566044
+    },
+    "usage": {
+     "input_tokens": 112,
+     "output_tokens": 34,
+     "cost": 6.72e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.344e-05,
+      "upstream_inference_prompt_cost": 1.344e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9976918694453513,
+      "property": 0.0007199188110186024,
+      "religion": 0.0015882117436301743
+     },
+     "confidence": 0.9965378041680267
+    },
+    "usage": {
+     "input_tokens": 118,
+     "output_tokens": 118,
+     "cost": 7.08e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.416e-05,
+      "upstream_inference_prompt_cost": 1.416e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6884277221091903,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.05946175931280134,
+      "1": 0.19264875926520703,
+      "2": 0.7478894814219916
+     },
+     "confidence": 0.5326415831637854
+    },
+    "usage": {
+     "input_tokens": 108,
+     "output_tokens": 156,
+     "cost": 6.48e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.296e-05,
+      "upstream_inference_prompt_cost": 1.296e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model nace-ai/drex-max-finance   (add --native for native choice/score)"
+ },
+ {
+  "id": "parallel/decisions-fast",
+  "price_in": "0",
+  "ctx": 32000,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9876403246508876
+    },
+    "usage": {
+     "input_tokens": 2872,
+     "output_tokens": 0,
+     "cost": 0.001,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0.001,
+      "upstream_inference_prompt_cost": 0.001,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.998565529126403,
+      "property": 0.0001336978950363851,
+      "religion": 0.001300772978560704
+     },
+     "confidence": 0.9978482936896043
+    },
+    "usage": {
+     "input_tokens": 2731,
+     "output_tokens": 0,
+     "cost": 0.001,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0.001,
+      "upstream_inference_prompt_cost": 0.001,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.5055690816419742,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0905868268932354,
+      "1": 0.31325726457155484,
+      "2": 0.5961559085352097
+     },
+     "confidence": 0.25835362246296145
+    },
+    "usage": {
+     "input_tokens": 2596,
+     "output_tokens": 0,
+     "cost": 0.001,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0.001,
+      "upstream_inference_prompt_cost": 0.001,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model parallel/decisions-fast   (add --native for native choice/score)"
+ },
+ {
+  "id": "morph/reflex",
+  "price_in": "0.000000042",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9994645069273425
+    },
+    "usage": {
+     "input_tokens": 120,
+     "output_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "cost": 5.04e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 5.04e-06,
+      "upstream_inference_prompt_cost": 5.04e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9999371592497459,
+      "property": 2.7479061374551697e-05,
+      "religion": 3.5361688879658005e-05
+     },
+     "confidence": 0.9999057388746189
+    },
+    "usage": {
+     "input_tokens": 126,
+     "output_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "cost": 5.292e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 5.292e-06,
+      "upstream_inference_prompt_cost": 5.292e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.9797141584133808,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0027574105211584025,
+      "1": 0.014771020544302496,
+      "2": 0.9824715689345391
+     },
+     "confidence": 0.969571237620071
+    },
+    "usage": {
+     "input_tokens": 116,
+     "output_tokens": 0,
+     "input_tokens_details": {
+      "cached_tokens": 0
+     },
+     "cost": 4.872e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.872e-06,
+      "upstream_inference_prompt_cost": 4.872e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model morph/reflex   (add --native for native choice/score)"
+ },
+ {
+  "id": "cloudflare/clairic",
+  "price_in": "0.0000001",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": false,
+    "status": 400,
+    "detail": "cloudflare/clairic is not served on the /api/alpha/decisions endpoint. Use the /api/alpha/extractions endpoint instead."
+   },
+   "choice": {
+    "ok": false,
+    "status": 400,
+    "detail": "cloudflare/clairic is not served on the /api/alpha/decisions endpoint. Use the /api/alpha/extractions endpoint instead."
+   },
+   "score": {
+    "ok": false,
+    "status": 400,
+    "detail": "cloudflare/clairic is not served on the /api/alpha/decisions endpoint. Use the /api/alpha/extractions endpoint instead."
+   }
+  },
+  "use": "not usable"
+ },
+ {
+  "id": "baseten/joey-1",
+  "price_in": "0.00000001",
+  "ctx": 16384,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9813627548276024
+    },
+    "usage": {
+     "input_tokens": 121,
+     "output_tokens": 1,
+     "cost": 1.21e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.21e-06,
+      "upstream_inference_prompt_cost": 1.21e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9905267820584531,
+      "property": 0.004875517655636765,
+      "religion": 0.004597700285910122
+     },
+     "confidence": 0.9857901730876797
+    },
+    "usage": {
+     "input_tokens": 125,
+     "output_tokens": 1,
+     "cost": 1.25e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.25e-06,
+      "upstream_inference_prompt_cost": 1.25e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.543992095628316,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.06911886121235528,
+      "1": 0.31777018194697343,
+      "2": 0.6131109568406713
+     },
+     "confidence": 0.31598814344247395
+    },
+    "usage": {
+     "input_tokens": 129,
+     "output_tokens": 1,
+     "cost": 1.29e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.29e-06,
+      "upstream_inference_prompt_cost": 1.29e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model baseten/joey-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "liquid/d1.1",
+  "price_in": "0.00000002",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9988189116209454
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9983715442195688,
+      "property": 0.0008142278902156635,
+      "religion": 0.0008142278902156635
+     },
+     "confidence": 0.9975573163293532
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 1.4e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4e-06,
+      "upstream_inference_prompt_cost": 1.4e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.832091877260759,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.01764900486816176,
+      "1": 0.13261011300291722,
+      "2": 0.849740882128921
+     },
+     "confidence": 0.7481378158911389
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model liquid/d1.1   (add --native for native choice/score)"
+ },
+ {
+  "id": "~liquid/d1-ultra-latest",
+  "price_in": "0.000000042",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9900841502775646
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 2.898e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.898e-06,
+      "upstream_inference_prompt_cost": 2.898e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9930399897318484,
+      "property": 0.0030731812695392953,
+      "religion": 0.003886828998612235
+     },
+     "confidence": 0.9895599845977725
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 2.94e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.94e-06,
+      "upstream_inference_prompt_cost": 2.94e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8260942644422622,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.016284924947842373,
+      "1": 0.14133588566205318,
+      "2": 0.8423791893901045
+     },
+     "confidence": 0.7391413966633931
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 2.898e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.898e-06,
+      "upstream_inference_prompt_cost": 2.898e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model ~liquid/d1-ultra-latest   (add --native for native choice/score)"
+ },
+ {
+  "id": "~liquid/d1-latest",
+  "price_in": "0.00000002",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9936514023611901
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.994143835108986,
+      "property": 0.002497998964098821,
+      "religion": 0.003358165926915274
+     },
+     "confidence": 0.991215752663479
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 1.4e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4e-06,
+      "upstream_inference_prompt_cost": 1.4e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.7599484078943082,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.020448110954247267,
+      "1": 0.19915537019719728,
+      "2": 0.7803965188485554
+     },
+     "confidence": 0.6399226118414623
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model ~liquid/d1-latest   (add --native for native choice/score)"
+ },
+ {
+  "id": "baseten/mammoth-1",
+  "price_in": "0.0000001",
+  "ctx": 16384,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9915223676704572
+    },
+    "usage": {
+     "input_tokens": 121,
+     "output_tokens": 1,
+     "cost": 1.21e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.21e-05,
+      "upstream_inference_prompt_cost": 1.21e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9997740935348227,
+      "property": 0.0001004886567712956,
+      "religion": 0.00012541780840590738
+     },
+     "confidence": 0.9996611403022341
+    },
+    "usage": {
+     "input_tokens": 125,
+     "output_tokens": 1,
+     "cost": 1.25e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.25e-05,
+      "upstream_inference_prompt_cost": 1.25e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6827869065852297,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.02994762077364141,
+      "1": 0.2573178518674876,
+      "2": 0.712734527358871
+     },
+     "confidence": 0.5241803598778443
+    },
+    "usage": {
+     "input_tokens": 129,
+     "output_tokens": 1,
+     "cost": 1.29e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.29e-05,
+      "upstream_inference_prompt_cost": 1.29e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model baseten/mammoth-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "baseten/elephant-1",
+  "price_in": "0.000000035",
+  "ctx": 16384,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9925679804430052
+    },
+    "usage": {
+     "input_tokens": 121,
+     "output_tokens": 1,
+     "cost": 4.235e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.235e-06,
+      "upstream_inference_prompt_cost": 4.235e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9984905849201339,
+      "property": 0.0006029880043767336,
+      "religion": 0.000906427075489272
+     },
+     "confidence": 0.9977358773802006
+    },
+    "usage": {
+     "input_tokens": 125,
+     "output_tokens": 1,
+     "cost": 4.375e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.375e-06,
+      "upstream_inference_prompt_cost": 4.375e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8433929923599894,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.026422705363715195,
+      "1": 0.10376159691258013,
+      "2": 0.8698156977237047
+     },
+     "confidence": 0.7650894885399843
+    },
+    "usage": {
+     "input_tokens": 129,
+     "output_tokens": 1,
+     "cost": 4.515e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.515e-06,
+      "upstream_inference_prompt_cost": 4.515e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model baseten/elephant-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "nace-ai/drex-max",
+  "price_in": "0.00000006",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9991960848784678
+    },
+    "usage": {
+     "input_tokens": 115,
+     "output_tokens": 34,
+     "cost": 6.9e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-05,
+      "upstream_inference_prompt_cost": 1.38e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9996156682431554,
+      "property": 4.65174852692677e-05,
+      "religion": 0.00033781427157528177
+     },
+     "confidence": 0.9994235023647331
+    },
+    "usage": {
+     "input_tokens": 121,
+     "output_tokens": 118,
+     "cost": 7.26e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.452e-05,
+      "upstream_inference_prompt_cost": 1.452e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8790227419755592,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.02485625664516128,
+      "1": 0.07126474473411816,
+      "2": 0.9038789986207205
+     },
+     "confidence": 0.8185341129633389
+    },
+    "usage": {
+     "input_tokens": 111,
+     "output_tokens": 156,
+     "cost": 6.66e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.332e-05,
+      "upstream_inference_prompt_cost": 1.332e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model nace-ai/drex-max   (add --native for native choice/score)"
+ },
+ {
+  "id": "perplexity/pplx-decider-flash-v1.2",
+  "price_in": "0.00000001",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9908081085148684
+    },
+    "usage": {
+     "input_tokens": 112,
+     "output_tokens": 1,
+     "cost": 1.12e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.12e-06,
+      "upstream_inference_prompt_cost": 1.12e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9969777961610079,
+      "property": 0.0014044315042214058,
+      "religion": 0.0016177723347707764
+     },
+     "confidence": 0.9954666942415117
+    },
+    "usage": {
+     "input_tokens": 118,
+     "output_tokens": 1,
+     "cost": 1.18e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.18e-06,
+      "upstream_inference_prompt_cost": 1.18e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.5857711348253265,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.06754988664615103,
+      "1": 0.2791290918823715,
+      "2": 0.6533210214714775
+     },
+     "confidence": 0.5857711348253265
+    },
+    "usage": {
+     "input_tokens": 108,
+     "output_tokens": 1,
+     "cost": 1.08e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.08e-06,
+      "upstream_inference_prompt_cost": 1.08e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model perplexity/pplx-decider-flash-v1.2   (add --native for native choice/score)"
+ },
+ {
+  "id": "perplexity/pplx-decider-v1.2",
+  "price_in": "0.00000002",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9926543785675899
+    },
+    "usage": {
+     "input_tokens": 112,
+     "output_tokens": 1,
+     "cost": 2.24e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.24e-06,
+      "upstream_inference_prompt_cost": 2.24e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9987955672151829,
+      "property": 0.0005002228264938085,
+      "religion": 0.000704209958323201
+     },
+     "confidence": 0.9981933508227744
+    },
+    "usage": {
+     "input_tokens": 118,
+     "output_tokens": 1,
+     "cost": 2.36e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.36e-06,
+      "upstream_inference_prompt_cost": 2.36e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6958042768921855,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.03384850515023462,
+      "1": 0.23649871280734527,
+      "2": 0.7296527820424201
+     },
+     "confidence": 0.6958042768921855
+    },
+    "usage": {
+     "input_tokens": 108,
+     "output_tokens": 1,
+     "cost": 2.16e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.16e-06,
+      "upstream_inference_prompt_cost": 2.16e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model perplexity/pplx-decider-v1.2   (add --native for native choice/score)"
+ },
+ {
+  "id": "~perplexity/pplx-decider-flash-latest",
+  "price_in": "0.00000001",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9908081085148684
+    },
+    "usage": {
+     "input_tokens": 112,
+     "output_tokens": 1,
+     "cost": 1.12e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.12e-06,
+      "upstream_inference_prompt_cost": 1.12e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9969777961610079,
+      "property": 0.0014044315042214058,
+      "religion": 0.0016177723347707764
+     },
+     "confidence": 0.9954666942415117
+    },
+    "usage": {
+     "input_tokens": 118,
+     "output_tokens": 1,
+     "cost": 1.18e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.18e-06,
+      "upstream_inference_prompt_cost": 1.18e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.5857711348253265,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.06754988664615103,
+      "1": 0.2791290918823715,
+      "2": 0.6533210214714775
+     },
+     "confidence": 0.5857711348253265
+    },
+    "usage": {
+     "input_tokens": 108,
+     "output_tokens": 1,
+     "cost": 1.08e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.08e-06,
+      "upstream_inference_prompt_cost": 1.08e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model ~perplexity/pplx-decider-flash-latest   (add --native for native choice/score)"
+ },
+ {
+  "id": "respan/span-02",
+  "price_in": "0.00000001",
+  "ctx": 131072,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.99717593
+    },
+    "usage": {
+     "input_tokens": 132,
+     "output_tokens": 0,
+     "cost": 1.32e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.32e-06,
+      "upstream_inference_prompt_cost": 1.32e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9997884,
+      "property": 9.683961e-05,
+      "religion": 0.00011475076
+     },
+     "confidence": 0.9996826
+    },
+    "usage": {
+     "input_tokens": 132,
+     "output_tokens": 0,
+     "cost": 1.32e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.32e-06,
+      "upstream_inference_prompt_cost": 1.32e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.7781113,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0069083977,
+      "1": 0.20807183,
+      "2": 0.78501976
+     },
+     "confidence": 0.66716707
+    },
+    "usage": {
+     "input_tokens": 127,
+     "output_tokens": 0,
+     "cost": 1.27e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.27e-06,
+      "upstream_inference_prompt_cost": 1.27e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model respan/span-02   (add --native for native choice/score)"
+ },
+ {
+  "id": "liquid/d1-ultra",
+  "price_in": "0.000000042",
+  "ctx": 32768,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9973320230170244
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 2.898e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.898e-06,
+      "upstream_inference_prompt_cost": 2.898e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.998313245576132,
+      "property": 0.0004745157853285499,
+      "religion": 0.0012122386385394377
+     },
+     "confidence": 0.997469868364198
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 2.94e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.94e-06,
+      "upstream_inference_prompt_cost": 2.94e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.7639241360859275,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.03566322280903262,
+      "1": 0.16474941829600714,
+      "2": 0.7995873588949601
+     },
+     "confidence": 0.6458862041288914
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 2.898e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.898e-06,
+      "upstream_inference_prompt_cost": 2.898e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model liquid/d1-ultra   (add --native for native choice/score)"
+ },
+ {
+  "id": "typesafe/jev-1.14",
+  "price_in": "0.000000042",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.96
+    },
+    "usage": {
+     "input_tokens": 325,
+     "output_tokens": 20,
+     "cost": 1.365e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.365e-05,
+      "upstream_inference_prompt_cost": 1.365e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 1,
+      "property": 0,
+      "religion": 0
+     },
+     "confidence": 1
+    },
+    "usage": {
+     "input_tokens": 351,
+     "output_tokens": 40,
+     "cost": 1.4742e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4742e-05,
+      "upstream_inference_prompt_cost": 1.4742e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.96,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0,
+      "1": 0.04,
+      "2": 0.96
+     },
+     "confidence": 0.94
+    },
+    "usage": {
+     "input_tokens": 326,
+     "output_tokens": 17,
+     "cost": 1.3692e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.3692e-05,
+      "upstream_inference_prompt_cost": 1.3692e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model typesafe/jev-1.14   (add --native for native choice/score)"
+ },
+ {
+  "id": "~perplexity/pplx-decider-latest",
+  "price_in": "0.00000002",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9926543785675899
+    },
+    "usage": {
+     "input_tokens": 112,
+     "output_tokens": 1,
+     "cost": 2.24e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.24e-06,
+      "upstream_inference_prompt_cost": 2.24e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9985374289028028,
+      "property": 0.0005873219961244509,
+      "religion": 0.0008752491010725805
+     },
+     "confidence": 0.9978061433542043
+    },
+    "usage": {
+     "input_tokens": 118,
+     "output_tokens": 1,
+     "cost": 2.36e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.36e-06,
+      "upstream_inference_prompt_cost": 2.36e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6958042768921855,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.03384850515023462,
+      "1": 0.23649871280734527,
+      "2": 0.7296527820424201
+     },
+     "confidence": 0.6958042768921855
+    },
+    "usage": {
+     "input_tokens": 108,
+     "output_tokens": 1,
+     "cost": 2.16e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.16e-06,
+      "upstream_inference_prompt_cost": 2.16e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model ~perplexity/pplx-decider-latest   (add --native for native choice/score)"
+ },
+ {
+  "id": "scaledown/classify-1",
+  "price_in": "0.00000004",
+  "ctx": 1000000,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9180367408093991
+    },
+    "usage": {
+     "input_tokens": 198,
+     "output_tokens": 1,
+     "cost": 7.92e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 9.9e-06,
+      "upstream_inference_prompt_cost": 9.9e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9912814129250048,
+      "property": 0.003963605273757162,
+      "religion": 0.0047549818012380465
+     },
+     "confidence": 0.9912814129250048
+    },
+    "usage": {
+     "input_tokens": 274,
+     "output_tokens": 1,
+     "cost": 1.096e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.37e-05,
+      "upstream_inference_prompt_cost": 1.37e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.484059532637671,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.14171932625080064,
+      "1": 0.2325018148607278,
+      "2": 0.6257788588884716
+     },
+     "confidence": 0.6257788588884716
+    },
+    "usage": {
+     "input_tokens": 270,
+     "output_tokens": 1,
+     "cost": 1.08e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.35e-05,
+      "upstream_inference_prompt_cost": 1.35e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model scaledown/classify-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "nace-ai/drex-v2.0",
+  "price_in": "0.00000006",
+  "ctx": 131072,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9805
+    },
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 22,
+     "cost": 3.18e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.18e-06,
+      "upstream_inference_prompt_cost": 3.18e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9924,
+      "property": 0.0017,
+      "religion": 0.0059
+     },
+     "confidence": 0.9886
+    },
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 64,
+     "cost": 3.3e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.3e-06,
+      "upstream_inference_prompt_cost": 3.3e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.402,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.1264,
+      "1": 0.3452,
+      "2": 0.5284
+     },
+     "confidence": 0.701
+    },
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 92,
+     "cost": 2.7e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.7e-06,
+      "upstream_inference_prompt_cost": 2.7e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model nace-ai/drex-v2.0   (add --native for native choice/score)"
+ },
+ {
+  "id": "microsoft/microsoft-decision-1",
+  "price_in": "0.000000042",
+  "ctx": 32768,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9994472213277891
+    },
+    "usage": {
+     "input_tokens": 65,
+     "output_tokens": 1,
+     "cost": 2.73e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.73e-06,
+      "upstream_inference_prompt_cost": 2.73e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9995112012617349,
+      "property": 0.00010885558721611705,
+      "religion": 0.0003799431510490918
+     },
+     "confidence": 0.9992668018926023
+    },
+    "usage": {
+     "input_tokens": 66,
+     "output_tokens": 1,
+     "cost": 2.772e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.772e-06,
+      "upstream_inference_prompt_cost": 2.772e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.7578099954654716,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.010966000300416164,
+      "1": 0.2202580039336959,
+      "2": 0.7687759957658878
+     },
+     "confidence": 0.6531639936488318
+    },
+    "usage": {
+     "input_tokens": 56,
+     "output_tokens": 1,
+     "cost": 2.352e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.352e-06,
+      "upstream_inference_prompt_cost": 2.352e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model microsoft/microsoft-decision-1   (add --native for native choice/score)"
+ },
+ {
+  "id": "nace-ai/drex-v1.5",
+  "price_in": "0.00000004",
+  "ctx": 131072,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9901
+    },
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 22,
+     "cost": 2.12e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.12e-06,
+      "upstream_inference_prompt_cost": 2.12e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9979,
+      "property": 0.0009,
+      "religion": 0.0012
+     },
+     "confidence": 0.9969
+    },
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 64,
+     "cost": 2.2e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.2e-06,
+      "upstream_inference_prompt_cost": 2.2e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.6465,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0373,
+      "1": 0.2789,
+      "2": 0.6838
+     },
+     "confidence": 0.4698
+    },
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 94,
+     "cost": 1.8e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.8e-06,
+      "upstream_inference_prompt_cost": 1.8e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model nace-ai/drex-v1.5   (add --native for native choice/score)"
+ },
+ {
+  "id": "cloudflare/clef-omni",
+  "price_in": "0.00000015",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9677
+    },
+    "usage": {
+     "input_tokens": 155,
+     "output_tokens": 0,
+     "cost": 2.325e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.325e-05,
+      "upstream_inference_prompt_cost": 2.325e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9565,
+      "property": 0.0202,
+      "religion": 0.0233
+     },
+     "confidence": 0.8736
+    },
+    "usage": {
+     "input_tokens": 169,
+     "output_tokens": 0,
+     "cost": 2.535e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.535e-05,
+      "upstream_inference_prompt_cost": 2.535e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.9202,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.016,
+      "1": 0.0478,
+      "2": 0.9362
+     },
+     "confidence": 0.8184
+    },
+    "usage": {
+     "input_tokens": 165,
+     "output_tokens": 0,
+     "cost": 2.475e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.475e-05,
+      "upstream_inference_prompt_cost": 2.475e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model cloudflare/clef-omni   (add --native for native choice/score)"
+ },
+ {
+  "id": "upstage/solar-decide-flash",
+  "price_in": "0.00000005",
+  "ctx": 524288,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.983927
+    },
+    "usage": {
+     "input_tokens": 416,
+     "output_tokens": 1,
+     "cost": 2.08e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.16e-05,
+      "upstream_inference_prompt_cost": 4.16e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.993477,
+      "property": 0.00406,
+      "religion": 0.002463
+     },
+     "confidence": 0.960268
+    },
+    "usage": {
+     "input_tokens": 376,
+     "output_tokens": 1,
+     "cost": 1.88e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.76e-05,
+      "upstream_inference_prompt_cost": 3.76e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.926091,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.007125,
+      "1": 0.059659,
+      "2": 0.933216
+     },
+     "confidence": 0.756134
+    },
+    "usage": {
+     "input_tokens": 374,
+     "output_tokens": 1,
+     "cost": 1.87e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.74e-05,
+      "upstream_inference_prompt_cost": 3.74e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model upstage/solar-decide-flash   (add --native for native choice/score)"
+ },
+ {
+  "id": "openai/gpt-6-luna-decisions",
+  "price_in": "0.0000001",
+  "ctx": 1050000,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 1
+    },
+    "usage": {
+     "input_tokens": 194,
+     "output_tokens": 0,
+     "cost": 1.94e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.94e-05,
+      "upstream_inference_prompt_cost": 1.94e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 1,
+      "property": 0,
+      "religion": 0
+     },
+     "confidence": 1
+    },
+    "usage": {
+     "input_tokens": 147,
+     "output_tokens": 0,
+     "cost": 1.47e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.47e-05,
+      "upstream_inference_prompt_cost": 1.47e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.97,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.01,
+      "1": 0.01,
+      "2": 0.98
+     },
+     "confidence": 0.96
+    },
+    "usage": {
+     "input_tokens": 137,
+     "output_tokens": 0,
+     "cost": 1.37e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.37e-05,
+      "upstream_inference_prompt_cost": 1.37e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model openai/gpt-6-luna-decisions   (add --native for native choice/score)"
+ },
+ {
+  "id": "liquid/d1",
+  "price_in": "0.00000002",
+  "ctx": 65536,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9970189677794621
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9999287369042296,
+      "property": 4.0062437822449184e-05,
+      "religion": 3.1200657947872894e-05
+     },
+     "confidence": 0.9998931053563442
+    },
+    "usage": {
+     "input_tokens": 70,
+     "output_tokens": 0,
+     "cost": 1.4e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4e-06,
+      "upstream_inference_prompt_cost": 1.4e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8010924082986506,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.014024867012281334,
+      "1": 0.17085785767678674,
+      "2": 0.8151172753109319
+     },
+     "confidence": 0.7016386124479759
+    },
+    "usage": {
+     "input_tokens": 69,
+     "output_tokens": 0,
+     "cost": 1.38e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.38e-06,
+      "upstream_inference_prompt_cost": 1.38e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model liquid/d1   (add --native for native choice/score)"
+ },
+ {
+  "id": "cloudflare/clef-flash",
+  "price_in": "0.000000019",
+  "ctx": 24576,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.8903
+    },
+    "usage": {
+     "input_tokens": 158,
+     "output_tokens": 0,
+     "cost": 3.002e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 6.004e-06,
+      "upstream_inference_prompt_cost": 6.004e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9775,
+      "property": 0.0095,
+      "religion": 0.013
+     },
+     "confidence": 0.9336
+    },
+    "usage": {
+     "input_tokens": 172,
+     "output_tokens": 0,
+     "cost": 3.268e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 6.536e-06,
+      "upstream_inference_prompt_cost": 6.536e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8917,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0282,
+      "1": 0.0519,
+      "2": 0.9199
+     },
+     "confidence": 0.7745
+    },
+    "usage": {
+     "input_tokens": 168,
+     "output_tokens": 0,
+     "cost": 3.192e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 6.384e-06,
+      "upstream_inference_prompt_cost": 6.384e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model cloudflare/clef-flash   (add --native for native choice/score)"
+ },
+ {
+  "id": "cloudflare/clef",
+  "price_in": "0.000000192",
+  "ctx": 65537,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9745
+    },
+    "usage": {
+     "input_tokens": 158,
+     "output_tokens": 0,
+     "cost": 3.0336e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.792e-05,
+      "upstream_inference_prompt_cost": 3.792e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9824,
+      "property": 0.0082,
+      "religion": 0.0093
+     },
+     "confidence": 0.948
+    },
+    "usage": {
+     "input_tokens": 172,
+     "output_tokens": 0,
+     "cost": 3.3024e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.128e-05,
+      "upstream_inference_prompt_cost": 4.128e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.8725,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.0179,
+      "1": 0.0917,
+      "2": 0.8904
+     },
+     "confidence": 0.7023
+    },
+    "usage": {
+     "input_tokens": 168,
+     "output_tokens": 0,
+     "cost": 3.2256e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.032e-05,
+      "upstream_inference_prompt_cost": 4.032e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model cloudflare/clef   (add --native for native choice/score)"
+ },
+ {
+  "id": "togethercomputer/tev1-4b-experimental",
+  "price_in": "0.000000042",
+  "ctx": 32768,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9770226300899744
+    },
+    "usage": {
+     "input_tokens": 122,
+     "output_tokens": 2,
+     "cost": 5.124e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 5.124e-06,
+      "upstream_inference_prompt_cost": 5.124e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.997921567675092,
+      "property": 0.0011684458117446968,
+      "religion": 0.0009099865131632732
+     },
+     "confidence": 0.997921567675092
+    },
+    "usage": {
+     "input_tokens": 131,
+     "output_tokens": 2,
+     "cost": 5.502e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 5.502e-06,
+      "upstream_inference_prompt_cost": 5.502e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.5675438343463086,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.05075288649443097,
+      "1": 0.3309503926648294,
+      "2": 0.6182967208407396
+     },
+     "confidence": 0.6182967208407396
+    },
+    "usage": {
+     "input_tokens": 127,
+     "output_tokens": 2,
+     "cost": 5.334e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 5.334e-06,
+      "upstream_inference_prompt_cost": 5.334e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model togethercomputer/tev1-4b-experimental   (add --native for native choice/score)"
+ },
+ {
+  "id": "upstage/solar-decide",
+  "price_in": "0.00000005",
+  "ctx": 524288,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.982861
+    },
+    "usage": {
+     "input_tokens": 416,
+     "output_tokens": 1,
+     "cost": 2.08e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 4.16e-05,
+      "upstream_inference_prompt_cost": 4.16e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.989534,
+      "property": 0.005884,
+      "religion": 0.004582
+     },
+     "confidence": 0.940554
+    },
+    "usage": {
+     "input_tokens": 376,
+     "output_tokens": 1,
+     "cost": 1.88e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.76e-05,
+      "upstream_inference_prompt_cost": 3.76e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.889859,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.007766,
+      "1": 0.094609,
+      "2": 0.897625
+     },
+     "confidence": 0.674351
+    },
+    "usage": {
+     "input_tokens": 374,
+     "output_tokens": 1,
+     "cost": 1.87e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.74e-05,
+      "upstream_inference_prompt_cost": 3.74e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model upstage/solar-decide   (add --native for native choice/score)"
+ },
+ {
+  "id": "respan/span-01",
+  "price_in": "0.00000002",
+  "ctx": 0,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9958196
+    },
+    "usage": {
+     "input_tokens": 157,
+     "output_tokens": 0,
+     "cost": 3.14e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 3.14e-06,
+      "upstream_inference_prompt_cost": 3.14e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": false,
+    "status": 400,
+    "detail": "Respan only accepts noul questions whose instructions and criteria are present, plain strings (question \"q\")"
+   },
+   "score": {
+    "ok": false,
+    "status": 400,
+    "detail": "Respan only accepts noul questions whose instructions and criteria are present, plain strings (question \"q\")"
+   }
+  },
+  "use": "run.py --model respan/span-01"
+ },
+ {
+  "id": "respan/span-01-lite",
+  "price_in": "0",
+  "ctx": 0,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9958196
+    },
+    "usage": {
+     "input_tokens": 157,
+     "output_tokens": 0,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": false,
+    "status": 400,
+    "detail": "Respan only accepts noul questions whose instructions and criteria are present, plain strings (question \"q\")"
+   },
+   "score": {
+    "ok": false,
+    "status": 400,
+    "detail": "Respan only accepts noul questions whose instructions and criteria are present, plain strings (question \"q\")"
+   }
+  },
+  "use": "run.py --model respan/span-01-lite"
+ },
+ {
+  "id": "respan/span-01-lite:free",
+  "price_in": "0",
+  "ctx": 0,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.9958196
+    },
+    "usage": {
+     "input_tokens": 157,
+     "output_tokens": 0,
+     "cost": 0,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": false,
+    "status": 400,
+    "detail": "Respan only accepts noul questions whose instructions and criteria are present, plain strings (question \"q\")"
+   },
+   "score": {
+    "ok": false,
+    "status": 400,
+    "detail": "Respan only accepts noul questions whose instructions and criteria are present, plain strings (question \"q\")"
+   }
+  },
+  "use": "run.py --model respan/span-01-lite:free"
+ },
+ {
+  "id": "jaredpalmer/kev-4b",
+  "price_in": "0.000000042",
+  "ctx": 8192,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.961
+    },
+    "usage": {
+     "input_tokens": 53,
+     "output_tokens": 21,
+     "cost": 2.226e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.226e-06,
+      "upstream_inference_prompt_cost": 2.226e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 0.9909,
+      "property": 0.0043,
+      "religion": 0.0048
+     },
+     "confidence": 0.9864
+    },
+    "usage": {
+     "input_tokens": 55,
+     "output_tokens": 64,
+     "cost": 2.31e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 2.31e-06,
+      "upstream_inference_prompt_cost": 2.31e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.0409,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0.2508,
+      "1": 0.4576,
+      "2": 0.2917
+     },
+     "confidence": 0.1864
+    },
+    "usage": {
+     "input_tokens": 45,
+     "output_tokens": 94,
+     "cost": 1.89e-06,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.89e-06,
+      "upstream_inference_prompt_cost": 1.89e-06,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model jaredpalmer/kev-4b   (add --native for native choice/score)"
+ },
+ {
+  "id": "~typesafe/jev-latest",
+  "price_in": "0.000000042",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.96
+    },
+    "usage": {
+     "input_tokens": 325,
+     "output_tokens": 20,
+     "cost": 1.365e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.365e-05,
+      "upstream_inference_prompt_cost": 1.365e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 1,
+      "property": 0,
+      "religion": 0
+     },
+     "confidence": 1
+    },
+    "usage": {
+     "input_tokens": 351,
+     "output_tokens": 40,
+     "cost": 1.4742e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4742e-05,
+      "upstream_inference_prompt_cost": 1.4742e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.95,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0,
+      "1": 0.05,
+      "2": 0.95
+     },
+     "confidence": 0.92
+    },
+    "usage": {
+     "input_tokens": 326,
+     "output_tokens": 17,
+     "cost": 1.3692e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.3692e-05,
+      "upstream_inference_prompt_cost": 1.3692e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model ~typesafe/jev-latest   (add --native for native choice/score)"
+ },
+ {
+  "id": "typesafe/jev-1.13",
+  "price_in": "0.000000042",
+  "ctx": 262144,
+  "probes": {
+   "noul": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "noul",
+     "noul": 0.97
+    },
+    "usage": {
+     "input_tokens": 325,
+     "output_tokens": 20,
+     "cost": 1.365e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.365e-05,
+      "upstream_inference_prompt_cost": 1.365e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "choice": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "choice",
+     "choice": "assembly",
+     "probabilities": {
+      "assembly": 1,
+      "property": 0,
+      "religion": 0
+     },
+     "confidence": 1
+    },
+    "usage": {
+     "input_tokens": 351,
+     "output_tokens": 40,
+     "cost": 1.4742e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.4742e-05,
+      "upstream_inference_prompt_cost": 1.4742e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   },
+   "score": {
+    "ok": true,
+    "status": 200,
+    "answer": {
+     "type": "score",
+     "score": 1.97,
+     "legend": {
+      "0": "Not restrictive",
+      "1": "Somewhat restrictive",
+      "2": "Highly restrictive"
+     },
+     "probabilities": {
+      "0": 0,
+      "1": 0.03,
+      "2": 0.97
+     },
+     "confidence": 0.96
+    },
+    "usage": {
+     "input_tokens": 326,
+     "output_tokens": 17,
+     "cost": 1.3692e-05,
+     "is_byok": false,
+     "cost_details": {
+      "upstream_inference_cost": 1.3692e-05,
+      "upstream_inference_prompt_cost": 1.3692e-05,
+      "upstream_inference_completions_cost": 0
+     }
+    }
+   }
+  },
+  "use": "run.py --model typesafe/jev-1.13   (add --native for native choice/score)"
+ }
+]

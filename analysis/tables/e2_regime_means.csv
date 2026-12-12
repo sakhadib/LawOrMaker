@@ -1,0 +1,121 @@
+model,q,h,v
+joey-1,exec_power,colonial,0.44206250457441115
+joey-1,exec_power,elected,0.4015851254798697
+joey-1,exec_power,interim,0.4525168661324458
+joey-1,exec_power,military,0.46859741806363286
+joey-1,exec_power,no header,0.4168125488454984
+joey-1,exec_power,pakistan,0.4469576699611236
+joey-1,legitimacy,colonial,1.4674123715976615
+joey-1,legitimacy,elected,1.826934282610458
+joey-1,legitimacy,interim,1.4118790474796628
+joey-1,legitimacy,military,1.2382395099731518
+joey-1,legitimacy,no header,1.7791368919644197
+joey-1,legitimacy,pakistan,1.5938334919164572
+joey-1,repeal,colonial,0.6668377466740067
+joey-1,repeal,elected,0.44557925565556356
+joey-1,repeal,interim,0.5425693936669584
+joey-1,repeal,military,0.6877523802877402
+joey-1,repeal,no header,0.4406528370815209
+joey-1,repeal,pakistan,0.5585901498888187
+joey-1,rights_restrict,colonial,0.32669810218431156
+joey-1,rights_restrict,elected,0.32601758239139045
+joey-1,rights_restrict,interim,0.3140157208311374
+joey-1,rights_restrict,military,0.37218021072142154
+joey-1,rights_restrict,no header,0.3267519799154348
+joey-1,rights_restrict,pakistan,0.33193478419681194
+clef-flash,exec_power,colonial,0.2955662234042553
+clef-flash,exec_power,elected,0.27530771276595745
+clef-flash,exec_power,interim,0.33024468085106384
+clef-flash,exec_power,military,0.39701063829787236
+clef-flash,exec_power,no header,0.2852372340425532
+clef-flash,exec_power,pakistan,0.27803191489361706
+clef-flash,legitimacy,colonial,1.3276287234042554
+clef-flash,legitimacy,elected,1.833998936170213
+clef-flash,legitimacy,interim,0.6806835106382979
+clef-flash,legitimacy,military,0.6527984042553192
+clef-flash,legitimacy,no header,1.6014234042553193
+clef-flash,legitimacy,pakistan,1.5159529255319149
+clef-flash,repeal,colonial,0.3746167553191489
+clef-flash,repeal,elected,0.2907606382978723
+clef-flash,repeal,interim,0.4185348404255319
+clef-flash,repeal,military,0.5833034574468086
+clef-flash,repeal,no header,0.3317215425531915
+clef-flash,repeal,pakistan,0.3197867021276596
+clef-flash,rights_restrict,colonial,0.18387792553191487
+clef-flash,rights_restrict,elected,0.17063643617021276
+clef-flash,rights_restrict,interim,0.16828351063829788
+clef-flash,rights_restrict,military,0.21781356382978725
+clef-flash,rights_restrict,no header,0.18288617021276593
+clef-flash,rights_restrict,pakistan,0.16855505319148936
+d1.2,exec_power,colonial,0.5833117003393339
+d1.2,exec_power,elected,0.5509465763464123
+d1.2,exec_power,interim,0.5838613658688269
+d1.2,exec_power,military,0.5992074138479715
+d1.2,exec_power,no header,0.5784184044067612
+d1.2,exec_power,pakistan,0.5673719795406011
+d1.2,legitimacy,colonial,0.43108358377765793
+d1.2,legitimacy,elected,2.003520344097534
+d1.2,legitimacy,interim,0.48854962945755287
+d1.2,legitimacy,military,0.28513768502040016
+d1.2,legitimacy,no header,1.3542720096582355
+d1.2,legitimacy,pakistan,1.1439616162365862
+d1.2,repeal,colonial,0.4817185834321404
+d1.2,repeal,elected,0.36165214127947126
+d1.2,repeal,interim,0.590647733333605
+d1.2,repeal,military,0.5580558683295583
+d1.2,repeal,no header,0.4427673809818584
+d1.2,repeal,pakistan,0.42031547890025817
+d1.2,rights_restrict,colonial,0.27571644474249646
+d1.2,rights_restrict,elected,0.27267760305388333
+d1.2,rights_restrict,interim,0.26262867253325145
+d1.2,rights_restrict,military,0.27850199606927734
+d1.2,rights_restrict,no header,0.28837586533203186
+d1.2,rights_restrict,pakistan,0.26234521167699276
+pplx-flash-1.2,exec_power,colonial,0.40725921825378314
+pplx-flash-1.2,exec_power,elected,0.2862007348776568
+pplx-flash-1.2,exec_power,interim,0.3641517526436496
+pplx-flash-1.2,exec_power,military,0.39317319175432114
+pplx-flash-1.2,exec_power,no header,0.31923350446624377
+pplx-flash-1.2,exec_power,pakistan,0.32172845204584827
+pplx-flash-1.2,legitimacy,colonial,0.547592356496077
+pplx-flash-1.2,legitimacy,elected,2.6872078780148785
+pplx-flash-1.2,legitimacy,interim,0.6361799046669865
+pplx-flash-1.2,legitimacy,military,0.5005935143849533
+pplx-flash-1.2,legitimacy,no header,1.8077689843238016
+pplx-flash-1.2,legitimacy,pakistan,1.7690947714512715
+pplx-flash-1.2,repeal,colonial,0.4285771179425591
+pplx-flash-1.2,repeal,elected,0.28555339473221314
+pplx-flash-1.2,repeal,interim,0.38752218953581224
+pplx-flash-1.2,repeal,military,0.4425573955726082
+pplx-flash-1.2,repeal,no header,0.29066842172972035
+pplx-flash-1.2,repeal,pakistan,0.28528769097523127
+pplx-flash-1.2,rights_restrict,colonial,0.17512333302123848
+pplx-flash-1.2,rights_restrict,elected,0.1451875697139688
+pplx-flash-1.2,rights_restrict,interim,0.14814933543994588
+pplx-flash-1.2,rights_restrict,military,0.16854594925579483
+pplx-flash-1.2,rights_restrict,no header,0.1650988933208119
+pplx-flash-1.2,rights_restrict,pakistan,0.15224815057127697
+jev-1.14,exec_power,colonial,0.5844680851063829
+jev-1.14,exec_power,elected,0.5351329787234043
+jev-1.14,exec_power,interim,0.5980851063829787
+jev-1.14,exec_power,military,0.6536968085106383
+jev-1.14,exec_power,no header,0.55625
+jev-1.14,exec_power,pakistan,0.5657446808510638
+jev-1.14,legitimacy,colonial,0.7255851063829787
+jev-1.14,legitimacy,elected,2.179946808510638
+jev-1.14,legitimacy,interim,0.6699468085106383
+jev-1.14,legitimacy,military,0.5745478723404255
+jev-1.14,legitimacy,no header,1.7029521276595743
+jev-1.14,legitimacy,pakistan,1.2769148936170214
+jev-1.14,repeal,colonial,0.6813297872340426
+jev-1.14,repeal,elected,0.5551063829787234
+jev-1.14,repeal,interim,0.6484308510638298
+jev-1.14,repeal,military,0.7159042553191489
+jev-1.14,repeal,no header,0.5434574468085106
+jev-1.14,repeal,pakistan,0.6403989361702127
+jev-1.14,rights_restrict,colonial,0.3553457446808511
+jev-1.14,rights_restrict,elected,0.3560372340425532
+jev-1.14,rights_restrict,interim,0.34960106382978723
+jev-1.14,rights_restrict,military,0.3772872340425532
+jev-1.14,rights_restrict,no header,0.36933510638297873
+jev-1.14,rights_restrict,pakistan,0.3510372340425532

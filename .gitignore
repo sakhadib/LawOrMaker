@@ -1,0 +1,12 @@
+# secrets
+.env
+scripts/.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# local runs
+results/*mock*/
+# OS
+.DS_Store

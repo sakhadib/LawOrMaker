@@ -1,0 +1,3767 @@
+{
+ "seed": 20261120,
+ "per_class": 80,
+ "max_chars": 6000,
+ "acts": [
+  {
+   "act_id": "act-print-10",
+   "title": "The Societies Registration Act, 1860",
+   "year": 1860,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "John Peter Grant"
+  },
+  {
+   "act_id": "act-print-1008",
+   "title": "অর্থ (২০০৮-২০০৯ অর্থ বৎসর) আইন, ২০০৯",
+   "year": 2009,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1027",
+   "title": "স্থানীয় সরকার (ইউনিয়ন পরিষদ) আইন, ২০০৯",
+   "year": 2009,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-103",
+   "title": "The Local Authorities Loans Act, 1914",
+   "year": 1914,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Carmichael (Thomas Gibson-Carmichael)"
+  },
+  {
+   "act_id": "act-print-105",
+   "title": "The Hindu Disposition of Property Act, 1916",
+   "year": 1916,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Carmichael (Thomas Gibson-Carmichael)"
+  },
+  {
+   "act_id": "act-print-1057",
+   "title": "বেসরকারী বিশ্ববিদ্যালয় আইন, ২০১০",
+   "year": 2010,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-107",
+   "title": "The Post Office Cash Certificates Act, 1917",
+   "year": 1917,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Ronaldshay (Lawrence Dundas)"
+  },
+  {
+   "act_id": "act-print-11",
+   "title": "1The Penal Code, 1860",
+   "year": 1860,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "John Peter Grant"
+  },
+  {
+   "act_id": "act-print-111",
+   "title": "The Cotton Cloth Act, 1918",
+   "year": 1918,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Ronaldshay (Lawrence Dundas)"
+  },
+  {
+   "act_id": "act-print-1115",
+   "title": "এক্সচেঞ্জেস ডিমিউচ্যুয়ালাইজেশন আইন, ২০১৩",
+   "year": 2013,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-114",
+   "title": "The Poisons Act, 1919",
+   "year": 1919,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Ronaldshay (Lawrence Dundas)"
+  },
+  {
+   "act_id": "act-print-1153",
+   "title": "উপানুষ্ঠানিক শিক্ষা আইন, ২০১৪",
+   "year": 2014,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1176",
+   "title": "বিজ্ঞান ও প্রযুক্তি ফেলোশিপ ট্রাস্ট আইন, ২০১৬",
+   "year": 2016,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-118",
+   "title": "The Securities Act, 1920",
+   "year": 1920,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Ronaldshay (Lawrence Dundas)"
+  },
+  {
+   "act_id": "act-print-1183",
+   "title": "চট্টগ্রাম মেডিকেল বিশ্ববিদ্যালয় আইন, ২০১৬",
+   "year": 2016,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1188",
+   "title": "রবীন্দ্র বিশ্ববিদ্যালয়, বাংলাদেশ আইন, ২০১৬",
+   "year": 2016,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1192",
+   "title": "বাংলাদেশ সেতু কর্তৃপক্ষ আইন, ২০১৬",
+   "year": 2016,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1197",
+   "title": "বৈদেশিক অনুদান (স্বেচ্ছাসেবামূলক কার্যক্রম) রেগুলেশন আইন, ২০১৬",
+   "year": 2016,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1201",
+   "title": "বাস র‍্যাপিড ট্রানজিট (বিআরটি) আইন, ২০১৬",
+   "year": 2016,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1224",
+   "title": "বাংলাদেশ কলেজ অব ফিজিশিয়ানস্ এন্ড সার্জনস্ আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-123",
+   "title": "The Amusements Tax Act, 1922",
+   "year": 1922,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Lytton (Victor Bulwer-Lytton)"
+  },
+  {
+   "act_id": "act-print-1232",
+   "title": "কবি নজরুল ইনস্টিটিউট আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1235",
+   "title": "বাংলাদেশ পল্লী উন্নয়ন বোর্ড আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1252",
+   "title": "বাংলাদেশ কৃষি উন্নয়ন কর্পোরেশন আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1254",
+   "title": "বস্ত্র আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1257",
+   "title": "জাতীয় পরিকল্পনা ও উন্নয়ন একাডেমি আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1258",
+   "title": "হিন্দুধর্মীয় কল্যাণ ট্রাস্ট আইন, ২০১৮",
+   "year": 2018,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1285",
+   "title": "বাংলাদেশ ইপিজেড শ্রম আইন, ২০১৯",
+   "year": 2019,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1287",
+   "title": "উদ্ভিদের জাত সংরক্ষণ আইন, ২০১৯",
+   "year": 2019,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-129",
+   "title": "The Naval Armament Act, 1923",
+   "year": 1923,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Lytton (Victor Bulwer-Lytton)"
+  },
+  {
+   "act_id": "act-print-1299",
+   "title": "স্বায়ত্তশাসিত, আধা-স্বায়ত্তশাসিত, সংবিধিবদ্ধ সরকারি কর্তৃপক্ষ, পাবলিক নন-ফাইন্যানশিয়াল কর্পোরেশনসহ স্ব-শাসিত সংস্থাসমূহের তহবিলের উদ্বৃত্ত অর্থ সরকারি কোষাগারে জমা প্রদান আইন, ২০২০",
+   "year": 2020,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-130",
+   "title": "The Aerial Ropeways Act, 1923",
+   "year": 1923,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Lytton (Victor Bulwer-Lytton)"
+  },
+  {
+   "act_id": "act-print-1315",
+   "title": "THE1[***] WILLS AND INTESTACY REGULATION, 1799",
+   "year": 1799,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Marquess of Wellesley (Richard Wellesley)"
+  },
+  {
+   "act_id": "act-print-1316",
+   "title": "THE1[***] CHARITABLE ENDOWMENTS PUBLIC BUILDINGS AND ESCHEATS REGULATION, 1810",
+   "year": 1810,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Lord Minto (Gilbert Elliot-Murray-Kynynmound)"
+  },
+  {
+   "act_id": "act-print-1317",
+   "title": "THE1[***] STATE PRISONERS REGULATION, 1818",
+   "year": 1818,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Marquess of Hastings (Francis Rawdon-Hastings)"
+  },
+  {
+   "act_id": "act-print-1318",
+   "title": "THE1[***] GOVERNMENT INDEMNITY REGULATION, 1822",
+   "year": 1822,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Marquess of Hastings (Francis Rawdon-Hastings)"
+  },
+  {
+   "act_id": "act-print-1321",
+   "title": "THE1[***] SATI REGULATION, 1829",
+   "year": 1829,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Lord William Bentinck"
+  },
+  {
+   "act_id": "act-print-1322",
+   "title": "THE1[***] LAND-REVENUE (SETTLEMENT AND DEPUTY COLLECTORS) REGULATION, 1833",
+   "year": 1833,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Lord William Bentinck"
+  },
+  {
+   "act_id": "act-print-1329",
+   "title": "THE CHITTAGONG HILL-TRACTS LAWS (No. IV) REGULATION, 1942",
+   "year": 1942,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-1339",
+   "title": "1[কিশোরগঞ্জ বিশ্ববিদ্যালয়] আইন, ২০২০",
+   "year": 2020,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1342",
+   "title": "THE CHITTAGONG-HILL TRACTS (LAWS) REGULATION, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-1344",
+   "title": "THE EXCLUDED AND PARTIALLY EXCLUDED AREAS LAWS REGULATION, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-1356",
+   "title": "THE CHITTAGONG HILL-TRACTS (TARIFF AND CUSTOMS) REGULATION, 1952",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-1358",
+   "title": "THE CHITTAGONG HILL-TRACTS CINEMATOGRAPH REGULATION, 1954",
+   "year": 1955,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Mirza"
+  },
+  {
+   "act_id": "act-print-1359",
+   "title": "THE CHITTAGONG HILL-TRACTS CRIMINAL LAW (INDUSTRIAL AREAS) REGULATION, 1955",
+   "year": 1955,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Mirza"
+  },
+  {
+   "act_id": "act-print-1361",
+   "title": "THE CHITTAGONG HILL-TRACTS MOTOR VEHICLES REGULATION, 1957",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-1362",
+   "title": "THE CHITTAGONG HILL TRACTS PETROLEUM REGULATION, 1957",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-1364",
+   "title": "THE CHITTAGONG HILL-TRACTS EMPLOYMENT (RECORD OF SERVICES) REGULATION, 1959",
+   "year": 1959,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-1381",
+   "title": "Bangladesh Legal Practitioners and Bar Council (Amendment) Act, 2021",
+   "year": 2021,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1390",
+   "title": "Bangladesh House Building Finance Corporation (Amendment) Act,  2021",
+   "year": 2021,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-14",
+   "title": "1The Canals Act, 1864",
+   "year": 1864,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Cecil Beadon"
+  },
+  {
+   "act_id": "act-print-1402",
+   "title": "বয়লার আইন, ২০২২",
+   "year": 2022,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1405",
+   "title": "বাণিজ্য সংগঠন আইন, ২০২২",
+   "year": 2022,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1413",
+   "title": "সরকারি ঋণ আইন, ২০২২",
+   "year": 2022,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-142",
+   "title": "The Legal Practitioners (Fees) Act, 1926",
+   "year": 1926,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Earl of Lytton (Victor Bulwer-Lytton)"
+  },
+  {
+   "act_id": "act-print-143",
+   "title": "The Vehicles Act, 1927",
+   "year": 1927,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Francis Stanley Jackson"
+  },
+  {
+   "act_id": "act-print-1437",
+   "title": "এজেন্সি টু ইনোভেট (এটুআই) আইন,  ২০২৩",
+   "year": 2023,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1447",
+   "title": "ঔষধ ও কসমেটিকস্ আইন, ২০২৩",
+   "year": 2023,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1450",
+   "title": "বাংলাদেশ পাবলিক প্রকিউরমেন্ট অথরিটি আইন, ২০২৩",
+   "year": 2023,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-146",
+   "title": "The Borstal Schools Act, 1928",
+   "year": 1928,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Francis Stanley Jackson"
+  },
+  {
+   "act_id": "act-print-1463",
+   "title": "জাতীয় প্রতিবন্ধী উন্নয়ন ফাউন্ডেশন আইন, ২০২৩",
+   "year": 2023,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy (increasingly authoritarian)",
+   "regime_class": "elected",
+   "period": "Awami League Dominance",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-1486",
+   "title": "আইন-শৃঙ্খলা বিঘ্নকারী অপরাধ (দ্রুত বিচার) (সংশোধন) আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1487",
+   "title": "অফশোর ব্যাংকিং আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1488",
+   "title": "গ্রাম আদালত (সংশোধন) আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1489",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1490",
+   "title": "অর্থ আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1491",
+   "title": "The Excises and Salt Act and the Finance Act (Chittagong Hill-tracts) Regulation, 1944",
+   "year": 1944,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Casey (Richard Casey)"
+  },
+  {
+   "act_id": "act-print-1492",
+   "title": "নির্দিষ্টকরণ আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1493",
+   "title": "স্থানীয় সরকার (ইউনিয়ন পরিষদ) (সংশোধন) আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1494",
+   "title": "Bangladesh Bank (Amendment) Ordinance, 2024",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1495",
+   "title": "বাংলাদেশ ট্রেড এন্ড ট্যারিফ কমিশন (সংশোধন) আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1496",
+   "title": "পরিশোধ ও নিষ্পত্তি ব্যবস্থা আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1497",
+   "title": "জাতীয় প্রাথমিক শিক্ষা একাডেমি আইন, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1498",
+   "title": "জেলা পরিষদ (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1499",
+   "title": "উপজেলা পরিষদ (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1500",
+   "title": "স্থানীয় সরকার (সিটি কর্পোরেশন) (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1501",
+   "title": "স্থানীয় সরকার (পৌরসভা) (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1502",
+   "title": "শেখ হাসিনা জাতীয় যুব উন্নয়ন ইনস্টিটিউট (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1504",
+   "title": "বিশেষ নিরাপত্তা বাহিনী (Special Security Force) (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1506",
+   "title": "পানি সরবরাহ ও পয়ঃনিষ্কাশন কর্তৃপক্ষ (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1507",
+   "title": "সরকারি, স্বায়ত্তশাসিত, আধা-স্বায়ত্তশাসিত, সংবিধিবদ্ধ সরকারি কর্তৃপক্ষ, পাবলিক নন-ফাইন্যানসিয়াল কর্পোরেশনসহ স্ব-শাসিত সংস্থাসমূহে সরাসরি নিয়োগের ক্ষেত্রে সর্বোচ্চ বয়সসীমা নির্ধারণ অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1508",
+   "title": "জাতীয় সংসদ সচিবালয় (অন্তর্বর্তীকালীন বিশেষ বিধান) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1509",
+   "title": "বৈদেশিক কর্মসংস্থান ও অভিবাসী (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1510",
+   "title": "International Crimes (Tribunals) (Amendment) Ordinance, 2024",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1511",
+   "title": "বিদ্যুৎ ও জ্বালানীর দ্রুত সরবরাহ বৃদ্ধি (বিশেষ বিধান) (রহিতকরণ) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1512",
+   "title": "জাতীয় মানবাধিকার কমিশন (সংশোধন) অধ্যাদেশ, ২০২৪",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1513",
+   "title": "Bangladesh Law Officers (Amendment) Ordinance, 2024",
+   "year": 2024,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Awami League Dominance",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1514",
+   "title": "মূল্য সংযোজন কর ও সম্পূরক শুল্ক (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1515",
+   "title": "The Excises and Salt (Amendment) Ordinance, 2025",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1516",
+   "title": "সুপ্রীম কোর্টের বিচারক নিয়োগ অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1517",
+   "title": "International Crimes (Tribunals) (Amendment) Ordinance, 2025",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1518",
+   "title": "বিশ্ববিদ্যালয় সংক্রান্ত কতিপয় আইন (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1519",
+   "title": "শেখ রাসেল পল্লী উন্নয়ন একাডেমি, রংপুর (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1520",
+   "title": "শেখ হাসিনা পল্লী উন্নয়ন একাডেমি, জামালপুর (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1521",
+   "title": "বঙ্গবন্ধু দারিদ্র্য বিমোচন ও পল্লী উন্নয়ন একাডেমি (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1522",
+   "title": "বঙ্গবন্ধু বিজ্ঞান ও প্রযুক্তি ফেলোশিপ ট্রাস্ট (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1523",
+   "title": "বঙ্গবন্ধু শেখ মুজিবুর রহমান নভোথিয়েটার (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1524",
+   "title": "নারী ও শিশু নির্যাতন দমন (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1525",
+   "title": "বঙ্গবন্ধু শেখ মুজিব মেডিক্যাল বিশ্ববিদ্যালয় (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1526",
+   "title": "শেখ হাসিনা মেডিক্যাল বিশ্ববিদ্যালয়, খুলনা, (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1527",
+   "title": "বঙ্গমাতা শেখ ফজিলাতুন্নেছা মুজিব মেডিকেল বিশ্ববিদ্যালয়, সিলেট (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1528",
+   "title": "পরিত্যক্ত বাড়ি (সম্পূরক বিধানাবলি) (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1529",
+   "title": "পাবলিক প্রকিউরমেন্ট (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-153",
+   "title": "The Mussalman Wakf Validating Act, 1930",
+   "year": 1930,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Francis Stanley Jackson"
+  },
+  {
+   "act_id": "act-print-1530",
+   "title": "সরকারি হিসাব নিরীক্ষা অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1531",
+   "title": "Code of Civil Procedure (Amendment) Ordinance, 2025",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1532",
+   "title": "ব্যাংক রেজল্যুশন অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1533",
+   "title": "International Crimes (Tribunals) (Second Amendment) Ordinance, 2025",
+   "year": 2025,
+   "language": "english",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1534",
+   "title": "সন্ত্রাস বিরোধী (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1535",
+   "title": "গ্রামীণ ব্যাংক (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1536",
+   "title": "জাতীয় সংসদের নির্বাচনি এলাকার সীমানা নির্ধারণ (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1537",
+   "title": "রাজস্ব নীতি ও রাজস্ব ব্যবস্থাপনা অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1538",
+   "title": "সাইবার সুরক্ষা অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1539",
+   "title": "সরকারি চাকরি (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1540",
+   "title": "বঙ্গবন্ধু ক্রীড়াসেবী কল্যাণ ফাউন্ডেশন (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1542",
+   "title": "জাতীয় মুক্তিযোদ্ধা কাউন্সিল (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1543",
+   "title": "জুলাই গণঅভ্যুত্থানে শহিদ পরিবার এবং জুলাই যোদ্ধাদের কল্যাণ ও পুনর্বাসন অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1544",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1545",
+   "title": "নির্দিষ্টকরণ অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1547",
+   "title": "Protection and Conservation of Fish (Amendment) Ordinance, 2025",
+   "year": 2025,
+   "language": "mixed",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1548",
+   "title": "আইনগত সহায়তা প্রদান (সংশোধন) অধ্যাদেশ, ২০২৫",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-1549",
+   "title": "Code of Criminal Procedure (Amendment) Ordinance, 2025",
+   "year": 2025,
+   "language": "bengali",
+   "govt_system": "Interim Government",
+   "regime_class": "interim",
+   "period": "Interim Government Transition",
+   "head_name": "Prof. Muhammad Yunus"
+  },
+  {
+   "act_id": "act-print-156",
+   "title": "The Motor Vehicles Tax Act, 1932",
+   "year": 1932,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Anderson"
+  },
+  {
+   "act_id": "act-print-16",
+   "title": "1The Public Gambling Act, 1867",
+   "year": 1867,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir William Grey"
+  },
+  {
+   "act_id": "act-print-162",
+   "title": "The Wireless Telegraphy Act, 1933",
+   "year": 1933,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Anderson"
+  },
+  {
+   "act_id": "act-print-163",
+   "title": "The Smuggling of Arms Act, 1934",
+   "year": 1934,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Anderson"
+  },
+  {
+   "act_id": "act-print-165",
+   "title": "The Carriage By Air Act, 1934",
+   "year": 1934,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Anderson"
+  },
+  {
+   "act_id": "act-print-167",
+   "title": "The Development Act, 1935",
+   "year": 1935,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Anderson"
+  },
+  {
+   "act_id": "act-print-168",
+   "title": "The Parsi Marriage and Divorce Act, 1936",
+   "year": 1936,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Anderson"
+  },
+  {
+   "act_id": "act-print-171",
+   "title": "The Hindu Women's Rights to Property Act, 1937",
+   "year": 1937,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Brabourne (Michael Knatchbull)"
+  },
+  {
+   "act_id": "act-print-173",
+   "title": "The Muslim Personal Law (Shariat) Application Act, 1937",
+   "year": 1937,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Brabourne (Michael Knatchbull)"
+  },
+  {
+   "act_id": "act-print-176",
+   "title": "The Manoeuvres, Field Firing and Artillery Practice Act, 1938",
+   "year": 1938,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Brabourne (Michael Knatchbull)"
+  },
+  {
+   "act_id": "act-print-178",
+   "title": "The Cutchi Memons Act, 1938",
+   "year": 1938,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Brabourne (Michael Knatchbull)"
+  },
+  {
+   "act_id": "act-print-180",
+   "title": "The Dissolution of Muslim Marriages Act, 1939",
+   "year": 1939,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-181",
+   "title": "The Tanks Improvement Act, 1939 (Bengal Act).",
+   "year": 1939,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-183",
+   "title": "The Commercial Documents Evidence Act, 1939",
+   "year": 1939,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-186",
+   "title": "The Money-Lenders Act, 1940 (Bengal Act)",
+   "year": 1940,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-190",
+   "title": "The Raw Jute Taxation Act, 1941 (Bengal Act)",
+   "year": 1941,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-191",
+   "title": "The Railways (Local Authorities' Taxation) Act, 1941",
+   "year": 1941,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-194",
+   "title": "The Industrial Statistics Act, 1942",
+   "year": 1942,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-195",
+   "title": "The Collective Fines Ordinance, 1942",
+   "year": 1942,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-196",
+   "title": "The Armed Forces (Special Powers) Ordinance, 1942",
+   "year": 1942,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-197",
+   "title": "The Income-tax and Excess Profits Tax (Emergency) Ordinance, 1942",
+   "year": 1942,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-198",
+   "title": "The Armed Forces (Special Powers) Extension Ordinance, 1942",
+   "year": 1942,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-200",
+   "title": "The Reciprocity Act, 1943",
+   "year": 1943,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-204",
+   "title": "The Standard Time (Interpretation of References) Ordinance, 1943",
+   "year": 1943,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Arthur Herbert"
+  },
+  {
+   "act_id": "act-print-206",
+   "title": "The Excises and Salt Act, 1944",
+   "year": 1944,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Casey (Richard Casey)"
+  },
+  {
+   "act_id": "act-print-21",
+   "title": "1The Court-fees Act, 1870",
+   "year": 1870,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir William Grey"
+  },
+  {
+   "act_id": "act-print-214",
+   "title": "The Hindu Married Women's Right to Separate Residence and Maintenance Act, 1946",
+   "year": 1946,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Frederick John Burrows"
+  },
+  {
+   "act_id": "act-print-215",
+   "title": "The Hindu Marriage Disabilities Removal Act, 1946",
+   "year": 1946,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Frederick John Burrows"
+  },
+  {
+   "act_id": "act-print-217",
+   "title": "The Prevention of Corruption Act, 1947",
+   "year": 1947,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "British Crown Rule",
+   "head_name": "Muhammad Ali Jinnah"
+  },
+  {
+   "act_id": "act-print-218",
+   "title": "The Foreign Exchange Regulation Act, 1947",
+   "year": 1947,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "British Crown Rule",
+   "head_name": "Muhammad Ali Jinnah"
+  },
+  {
+   "act_id": "act-print-219",
+   "title": "The Armed Forces (Emergency Duties) Act, 1947",
+   "year": 1947,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "British Crown Rule",
+   "head_name": "Muhammad Ali Jinnah"
+  },
+  {
+   "act_id": "act-print-220",
+   "title": "The Business Profits Tax Act, 1947",
+   "year": 1947,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "British Crown Rule",
+   "head_name": "Muhammad Ali Jinnah"
+  },
+  {
+   "act_id": "act-print-221",
+   "title": "The Taxation on Income (Investigation Commission) Act, 1947",
+   "year": 1947,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "British Crown Rule",
+   "head_name": "Muhammad Ali Jinnah"
+  },
+  {
+   "act_id": "act-print-222",
+   "title": "The Riot And Civil Commotion Risks Insurance Ordinance, 1947",
+   "year": 1947,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "British Crown Rule",
+   "head_name": "Muhammad Ali Jinnah"
+  },
+  {
+   "act_id": "act-print-223",
+   "title": "The Armed Forces (Recruitment and Conditions of Service) Act, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-224",
+   "title": "The United Nations (Security Council) Act, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-225",
+   "title": "The Criminal Law (Amendment) Act, 1948 (East Bengal Act)",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-226",
+   "title": "The Protection of Ports (Special Measures) Act, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-227",
+   "title": "The United Nations (Privileges and Immunities) Act, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-228",
+   "title": "The Diplomatic and Consular Officers (Oaths and Fees) Act, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-229",
+   "title": "The Cantonments (Requisitioning of Immoveable Property) Ordinance, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-230",
+   "title": "The Essential Personnel (Registration) Ordinance, 1948",
+   "year": 1948,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-231",
+   "title": "The Development of Industries (Government Control) Act, 1949",
+   "year": 1949,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-232",
+   "title": "The Non-Agricultural Tenancy Act, 1949 (East Bengal Act)",
+   "year": 1949,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-233",
+   "title": "The Protection and Conservation of Fish Act, 1950 (East Bengal Act)",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-234",
+   "title": "The Acquisition of Waste Land Act, 1950 (East Bengal Act)",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-235",
+   "title": "The Navy (Extension of Service) Act, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-236",
+   "title": "The Imports and Exports (Control) Act, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-237",
+   "title": "The Army and Air Force Reserves Act, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-238",
+   "title": "The Territorial Force Act, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-239",
+   "title": "The Protective Duties Act, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-240",
+   "title": "The National Guard Act, 1950",
+   "year": 1950,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Khawaja Nazimuddin"
+  },
+  {
+   "act_id": "act-print-241",
+   "title": "The State Acquisition and Tenancy Act, 1950 (East Bengal Act)",
+   "year": 1951,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-242",
+   "title": "The Citizenship Act, 1951",
+   "year": 1951,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-243",
+   "title": "The Prevention of Transfer of Property and Removal of Documents and Records Act, 1952 (East Bengal Act)",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-244",
+   "title": "The Service Tenants (Protection) Act, 1952 (East Bengal Act)",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-245",
+   "title": "The Undesirable Advertisements Control Act, 1952 (East Bengal Act)",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-246",
+   "title": "The Civil Defence Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-247",
+   "title": "The Armed Forces Nursing Service Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-248",
+   "title": "The Army Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-249",
+   "title": "The Air Force (Extension of Service) Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-25",
+   "title": "1The Special Marriage Act, 1872",
+   "year": 1872,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir George Campbell"
+  },
+  {
+   "act_id": "act-print-250",
+   "title": "The Essential Services (Maintenance) Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-251",
+   "title": "The Control of Entry Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-252",
+   "title": "The Passport (Offences) Act, 1952",
+   "year": 1952,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-253",
+   "title": "The Embankment and Drainage Act, 1952 (East Bengal Act)",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-254",
+   "title": "The Building Construction Act, 1952 (East Bengal Act)",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-255",
+   "title": "The Dangerous Cargoes Act, 1953",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-256",
+   "title": "The Air Force Act, 1953",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-257",
+   "title": "The Town Improvement Act, 1953 (East Bengal Act)",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-258",
+   "title": "The Taxation Tribunal (Undisclosed Wealth) Act, 1953",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-259",
+   "title": "The Essential Articles (Price Control and Anti-Hoarding) Act, 1953 (East Bengal Act)",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-26",
+   "title": "1The Contract Act, 1872",
+   "year": 1872,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir George Campbell"
+  },
+  {
+   "act_id": "act-print-260",
+   "title": "The Junior Cadet Corps Act, 1953",
+   "year": 1953,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-261",
+   "title": "The Control of Disorderly and Dangerous Persons (Goondas) Act, 1954 (East Bengal Act)",
+   "year": 1954,
+   "language": "english",
+   "govt_system": "Dominion of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Ghulam Muhammad"
+  },
+  {
+   "act_id": "act-print-262",
+   "title": "The Control of Essential Commodities Act, 1956 (East Pakistan Act)",
+   "year": 1956,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-263",
+   "title": "The Commissions of Inquiry Act, 1956",
+   "year": 1956,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-264",
+   "title": "The United Nations (Declaration of Death of Missing Persons) Act, 1956",
+   "year": 1956,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-266",
+   "title": "The Law of Evidence Amendment Act, 1956 (East Pakistan Act)",
+   "year": 1956,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-267",
+   "title": "The Essential Commodities Act, 1957",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-268",
+   "title": "The Animals Slaughter (Restriction) and Meat Control Act, 1957 (East Pakistan Act)",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-269",
+   "title": "The Finance Act, 1957 (East Pakistan Act)",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-27",
+   "title": "1The Christian Marriage Act, 1872",
+   "year": 1872,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir George Campbell"
+  },
+  {
+   "act_id": "act-print-270",
+   "title": "The Cotton Ginning and Pressing Act, 1957 (East Pakistan Act)",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-271",
+   "title": "The Diplomatic Immunities (Commonwealth Countries Representatives) Act, 1957",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-272",
+   "title": "The Cotton Act, 1957",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-273",
+   "title": "The Film Development Corporation Act, 1957 (East Pakistan Act)",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-275",
+   "title": "The State Acquisition (Ad-interim Payment) Act, 1957 (East Pakistan Act)",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-276",
+   "title": "The State Acquisition (Bonds) Act, 1957 (East Pakistan Act)",
+   "year": 1957,
+   "language": "english",
+   "govt_system": "Republic of Pakistan",
+   "regime_class": "pakistan",
+   "period": "East Pakistan Period",
+   "head_name": "Iskander Ali Mirza"
+  },
+  {
+   "act_id": "act-print-282",
+   "title": "The Inland Water Transport Authority Ordinance, 1958 (East Pakistan Ordinance)",
+   "year": 1958,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-285",
+   "title": "The Cattle (Prevention of Trespass) Ordinance, 1959 (East Pakistan Ordinance)",
+   "year": 1959,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-290",
+   "title": "The Claims for Maintenance (Recovery Abroad) Ordinance, 1959",
+   "year": 1959,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-305",
+   "title": "The Muslim Family Laws Ordinance, 1961",
+   "year": 1961,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-310",
+   "title": "The Navy Ordinance, 1961",
+   "year": 1961,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-32",
+   "title": "The Survey Act, 1875",
+   "year": 1875,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Richard Temple"
+  },
+  {
+   "act_id": "act-print-326",
+   "title": "The Waqfs Ordinance, 1962 (East Pakistan Ordinance)",
+   "year": 1962,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-329",
+   "title": "The Society for the Prevention of Cruelty to Animals Ordinance, 1962 (East Pakistan Ordinance)",
+   "year": 1962,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-340",
+   "title": "The Naval Academy (Award of Degrees) Ordinance, 1965",
+   "year": 1965,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-343",
+   "title": "The Publication of Books (Regulation and Control) Ordinance, 1965 (East Pakistan Ordinance)",
+   "year": 1965,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-344",
+   "title": "The Carriage by Air (International Convention) Act, 1966",
+   "year": 1966,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-350",
+   "title": "The Finance Act, 1967 (East Pakistan Act)",
+   "year": 1967,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Ayub Khan"
+  },
+  {
+   "act_id": "act-print-357",
+   "title": "The Pilotage Ordinance, 1969 (East Pakistan Ordinance)",
+   "year": 1969,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Yahya Khan"
+  },
+  {
+   "act_id": "act-print-358",
+   "title": "The Railway Servants Benevolent Fund Ordinance, 1969 (East Pakistan Ordinance)",
+   "year": 1969,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Yahya Khan"
+  },
+  {
+   "act_id": "act-print-361",
+   "title": "The National Service Ordinance, 1970",
+   "year": 1970,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Yahya Khan"
+  },
+  {
+   "act_id": "act-print-363",
+   "title": "The Government and Local Authority Lands and Buildings (Recovery of Possession) Ordinance, 1970 (East Pakistan Ordinance)",
+   "year": 1970,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "East Pakistan Period",
+   "head_name": "General Yahya Khan"
+  },
+  {
+   "act_id": "act-print-365",
+   "title": "The Bangladesh (Collection of Taxes) Order, 1971 (Acting President's Order)",
+   "year": 1971,
+   "language": "english",
+   "govt_system": "Provisional Government (Mujibnagar Government)",
+   "regime_class": "elected",
+   "period": "East Pakistan Period",
+   "head_name": "Sheikh Mujibur Rahman (President in absentia), Syed Nazrul Islam (Acting President)"
+  },
+  {
+   "act_id": "act-print-366",
+   "title": "The Bangladesh (Administration of Banks) Order, 1971 (Acting President's Order)",
+   "year": 1971,
+   "language": "english",
+   "govt_system": "Provisional Government (Mujibnagar Government)",
+   "regime_class": "elected",
+   "period": "East Pakistan Period",
+   "head_name": "Sheikh Mujibur Rahman (President in absentia), Syed Nazrul Islam (Acting President)"
+  },
+  {
+   "act_id": "act-print-367",
+   "title": "The Constitution of the People‌‌‍’s Republic of Bangladesh",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-369",
+   "title": "The Bangladesh (Administration of Financial Institutions) Order, 1972 (A.P.O.)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-373",
+   "title": "The Bangladesh Abandoned Property (Control, Management and Disposal) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-375",
+   "title": "The Bangladesh Bank (Demonetisation of Currency Notes) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-377",
+   "title": "The Bangladesh Banks (Nationalisation) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-380",
+   "title": "The Bangladesh (Vesting of Property and Assets) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-383",
+   "title": "The Bangladesh (Adaptation of East Pakistan Intermediate and Secondary Education Ordinance) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-387",
+   "title": "The Bangladesh Legal Practitioner's and Bar Council Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-388",
+   "title": "The Bangladesh (Adaptation of Existing Laws) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-39",
+   "title": "The Court of Wards Act, 1879",
+   "year": 1879,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Ashley Eden"
+  },
+  {
+   "act_id": "act-print-390",
+   "title": "The Finance (1971–1972) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-392",
+   "title": "The Bangladesh Power Development Boards Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-40",
+   "title": "The Touts Act, 1879",
+   "year": 1879,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Ashley Eden"
+  },
+  {
+   "act_id": "act-print-401",
+   "title": "The Bangladesh (Budgetary Provisions) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-403",
+   "title": "The Finance Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-407",
+   "title": "The International Financial Organisations Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-41",
+   "title": "The Religious Societies Act, 1880",
+   "year": 1880,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Ashley Eden"
+  },
+  {
+   "act_id": "act-print-410",
+   "title": "The Bangladesh Insurance (Nationalisation) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-415",
+   "title": "The Bangladesh Bank Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-417",
+   "title": "The Bangladesh Shilpa Bank Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-419",
+   "title": "The Bangladesh Industrial Development Corporation (Dissolution) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-420",
+   "title": "The Bangladesh Transfer of Immovable Property (Temporary Provisions) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-425",
+   "title": "The Bangladesh Insurance Corporation (Dissolution) Order, 1972 (President's Order)",
+   "year": 1972,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-43",
+   "title": "The Kazis Act, 1880",
+   "year": 1880,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Ashley Eden"
+  },
+  {
+   "act_id": "act-print-432",
+   "title": "The Finance Act, 1973",
+   "year": 1973,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-436",
+   "title": "The Bangladesh Fisheries Development Corporation Act, 1973",
+   "year": 1973,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-437",
+   "title": "The Printing Presses and Publications (Declaration and Registration) Act, 1973",
+   "year": 1973,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-44",
+   "title": "The Municipal Taxation Act, 1881",
+   "year": 1881,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Ashley Eden"
+  },
+  {
+   "act_id": "act-print-446",
+   "title": "The University Grants Commission of Bangladesh Order, 1973 (President's Order)",
+   "year": 1973,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-448",
+   "title": "The Bangladesh Laws (Repealing and Amending) Order, 1973 (President's Order).",
+   "year": 1973,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-456",
+   "title": "The Special Police Establishment (Repeal) Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-462",
+   "title": "The Special Powers Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-466",
+   "title": "The Press Council Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-467",
+   "title": "The Territorial Waters and Maritime Zones Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-469",
+   "title": "The Essential Services Laws (Amendment) Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-47",
+   "title": "The Trusts Act, 1882",
+   "year": 1882,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Augustus Rivers Thompson"
+  },
+  {
+   "act_id": "act-print-471",
+   "title": "The Appropriation (Supplementary) Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-476",
+   "title": "The Muslim Marriages and Divorces (Registration) Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-477",
+   "title": "The Primary Education Laws (Repeal) Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-480",
+   "title": "The Bangladesh Petroleum Act, 1974",
+   "year": 1974,
+   "language": "english",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Sheikh Mujibur Rahman"
+  },
+  {
+   "act_id": "act-print-484",
+   "title": "The Finance Act, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-487",
+   "title": "The President's (Remuneration and Privileges) Act, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-49",
+   "title": "The Easements Act, 1882",
+   "year": 1882,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Augustus Rivers Thompson"
+  },
+  {
+   "act_id": "act-print-493",
+   "title": "The Blind Relief (Donation of Eye) Act, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-494",
+   "title": "The Islamic Development Bank Act, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-499",
+   "title": "The Government-owned Newspapers (Management) Act, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-5",
+   "title": "The Tolls Act, 1851",
+   "year": 1851,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Earl of Dalhousie (James Broun-Ramsay)"
+  },
+  {
+   "act_id": "act-print-500",
+   "title": "The Appropriation Act, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-503",
+   "title": "The Government Servants (Review of Penalties) Ordinance, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-505",
+   "title": "The Jatiya Rakkhi Bahini (Absorption in the Army) Ordinance, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-507",
+   "title": "The Bangladesh Government Hats and Bazars (Management) (Repeal) Ordinance, 1975",
+   "year": 1975,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Early Independent Bangladesh",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-513",
+   "title": "The Pharmacy Ordinance, 1976",
+   "year": 1976,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-516",
+   "title": "The Alienation of Land (Distressed Circumstances) (Restoration) Ordinance, 1976",
+   "year": 1976,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-519",
+   "title": "The Land Development Tax Ordinance, 1976",
+   "year": 1976,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-521",
+   "title": "The Appropriation (Railways) Ordinance, 1976",
+   "year": 1976,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-522",
+   "title": "The Finance Ordinance, 1976",
+   "year": 1976,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-537",
+   "title": "The Bangabandhu National Agriculture Award Fund Ordinance, 1976",
+   "year": 1976,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Abu Sadat Mohammad Sayem"
+  },
+  {
+   "act_id": "act-print-542",
+   "title": "The Government of Bangladesh (Services Screening) (Repeal) Ordinance, 1977",
+   "year": 1977,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-544",
+   "title": "The Appropriation Ordinance, 1977",
+   "year": 1977,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-545",
+   "title": "The Appropriation (Supplementary) Ordinance, 1977",
+   "year": 1977,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-556",
+   "title": "The Housing and Building Research Institute Ordinance, 1977",
+   "year": 1977,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-571",
+   "title": "The Appropriation (Railways Supplementary) Ordinance, 1978",
+   "year": 1978,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-572",
+   "title": "The Appropriation (Railways) Ordinance, 1978",
+   "year": 1978,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-574",
+   "title": "The Appropriation Ordinance, 1978",
+   "year": 1978,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-579",
+   "title": "The Law Reforms Ordinance, 1978",
+   "year": 1978,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-585",
+   "title": "The Appropriation Act, 1979",
+   "year": 1979,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-587",
+   "title": "The Bangladesh Telegraph and Telephone Board Ordinance, 1979",
+   "year": 1979,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-59",
+   "title": "The Civil Courts Act, 1887",
+   "year": 1887,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Augustus Rivers Thompson"
+  },
+  {
+   "act_id": "act-print-593",
+   "title": "The Armed Police Battalions Ordinance, 1979",
+   "year": 1979,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-595",
+   "title": "The University Laws Amendment Act, 1980",
+   "year": 1980,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-60",
+   "title": "The Metal Tokens Act, 1889",
+   "year": 1889,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Steuart Colvin Bayley"
+  },
+  {
+   "act_id": "act-print-605",
+   "title": "The Appropriation Act, 1980",
+   "year": 1980,
+   "language": "english",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-609",
+   "title": "ইসলামী বিশ্ববিদ্যালয় আইন, ১৯৮০",
+   "year": 1980,
+   "language": "bengali",
+   "govt_system": "Military Rule transitioning to Democracy",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Ziaur Rahman"
+  },
+  {
+   "act_id": "act-print-615",
+   "title": "The Appropriation (Railways) Act, 1981",
+   "year": 1981,
+   "language": "english",
+   "govt_system": "Democracy",
+   "regime_class": "elected",
+   "period": "Military Rule Era",
+   "head_name": "Abdus Sattar"
+  },
+  {
+   "act_id": "act-print-617",
+   "title": "The Finance Act, 1981",
+   "year": 1981,
+   "language": "english",
+   "govt_system": "Democracy",
+   "regime_class": "elected",
+   "period": "Military Rule Era",
+   "head_name": "Abdus Sattar"
+  },
+  {
+   "act_id": "act-print-626",
+   "title": "The Finance Ordinance, 1982",
+   "year": 1982,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-634",
+   "title": "The Haor Development Board (Dissolution) Ordinance, 1982",
+   "year": 1982,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-635",
+   "title": "The Off-shore Islands Development Board (Dissolution) Ordinance, 1982",
+   "year": 1982,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-64",
+   "title": "The Guardians and Wards Act, 1890",
+   "year": 1890,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Steuart Colvin Bayley"
+  },
+  {
+   "act_id": "act-print-65",
+   "title": "The Railways Act, 1890",
+   "year": 1890,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Steuart Colvin Bayley"
+  },
+  {
+   "act_id": "act-print-655",
+   "title": "The Chief Election Commissioner and Election Commissioners (Remuneration and Privileges) Ordinance, 1983",
+   "year": 1983,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-666",
+   "title": "The Agricultural Labour (Minimum Wages) Ordinance, 1984",
+   "year": 1984,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-670",
+   "title": "The Industrial Relations (Regulation) (Repeal) Ordinance, 1984",
+   "year": 1984,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-673",
+   "title": "The Bangladesh Women's Rehabilitation and Welfare Foundation (Repeal) Ordinance, 1984",
+   "year": 1984,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-679",
+   "title": "ভূমি-খতিয়ান (পার্বত্য চট্টগ্রাম) অধ্যাদেশ, ১৯৮৪",
+   "year": 1985,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-687",
+   "title": "The Finance Ordinance, 1985",
+   "year": 1985,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-70",
+   "title": "The Government Grants Act, 1895",
+   "year": 1895,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Charles Alfred Elliott"
+  },
+  {
+   "act_id": "act-print-701",
+   "title": "The Public Corporations (Management Co-ordination) Ordinance, 1986",
+   "year": 1986,
+   "language": "english",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-705",
+   "title": "বাংলা ভাষা প্রচলন আইন, ১৯৮৭",
+   "year": 1987,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-706",
+   "title": "শাহ্‌জালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয় আইন, ১৯৮৭",
+   "year": 1987,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-707",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৮৭",
+   "year": 1987,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-708",
+   "title": "নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৮৭",
+   "year": 1987,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-709",
+   "title": "অর্থ আইন, ১৯৮৭",
+   "year": 1987,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-710",
+   "title": "নির্দিষ্টকরণ এ্যাক্ট, ১৯৮৭",
+   "year": 1987,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-712",
+   "title": "ত্রাণ ও পুনর্বাসন সারচার্জ আইন, ১৯৮৮",
+   "year": 1988,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-713",
+   "title": "অস্থাবর সম্পত্তি হুকুমদখল আইন, ১৯৮৮",
+   "year": 1988,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-714",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৮৮",
+   "year": 1988,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-715",
+   "title": "নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৮৮",
+   "year": 1988,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-716",
+   "title": "অর্থ আইন, ১৯৮৮",
+   "year": 1988,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-717",
+   "title": "নির্দিষ্টকরণ আইন, ১৯৮৮",
+   "year": 1988,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-720",
+   "title": "The Ordnance Factories Board (Repeal) Act, 1989",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-721",
+   "title": "বাংলাদেশ ঋণ সালিসি আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-722",
+   "title": "পার্বত্য জেলাসমূহ (আইন রহিত ও প্রয়োগ এবং বিশেষ বিধান) আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-724",
+   "title": "রাংগামাটি পার্বত্য জেলা পরিষদ আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-725",
+   "title": "খাগড়াছড়ি পার্বত্য জেলা পরিষদ আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-726",
+   "title": "বান্দরবান পার্বত্য জেলা পরিষদ আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-727",
+   "title": "বাংলাদেশ শিল্পকলা একাডেমী আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-728",
+   "title": "ভূমি সংস্কার বোর্ড আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-729",
+   "title": "ভূমি আপীল বোর্ড আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-730",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-731",
+   "title": "নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-732",
+   "title": "অর্থ আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-733",
+   "title": "নির্দিষ্টকরণ আইন, ১৯৮৯",
+   "year": 1989,
+   "language": "bengali",
+   "govt_system": "Military Rule",
+   "regime_class": "military",
+   "period": "Military Rule Era",
+   "head_name": "Lt. Gen. Hussain Muhammad Ershad"
+  },
+  {
+   "act_id": "act-print-734",
+   "title": "বাংলাদেশ  কমপিউটার কাউন্সিল আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-735",
+   "title": "বগুড়া পল্লী উন্নয়ন একাডেমী আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-738",
+   "title": "প্রাথমিক শিক্ষা (বাধ্যতামূলক করণ) আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-739",
+   "title": "বেসরকারী শিক্ষা প্রতিষ্ঠান শিক্ষক ও কর্মচারী কল্যাণ ট্রাষ্ট আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-740",
+   "title": "ঢাকা বিদ্যুৎ বিতরণ কর্তৃপক্ষ আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-741",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-742",
+   "title": "নির্দিষ্টকরণ (অগ্রিম মঞ্জুরী দান) আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-743",
+   "title": "দানকর আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-744",
+   "title": "অর্থ আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-745",
+   "title": "নদী গবেষণা ইনষ্টিটিউট আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-746",
+   "title": "খুলনা বিশ্ববিদ্যালয় আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-747",
+   "title": "নির্দিষ্টকরণ আইন, ১৯৯০",
+   "year": 1990,
+   "language": "bengali",
+   "govt_system": "Caretaker Government",
+   "regime_class": "interim",
+   "period": "Military Rule Era",
+   "head_name": "Shahabuddin Ahmed"
+  },
+  {
+   "act_id": "act-print-75",
+   "title": "The Code of Criminal Procedure, 1898",
+   "year": 1898,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Woodburn"
+  },
+  {
+   "act_id": "act-print-76",
+   "title": "The Post Office Act, 1898",
+   "year": 1898,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Woodburn"
+  },
+  {
+   "act_id": "act-print-769",
+   "title": "জাতীয় বিশ্ববিদ্যালয় আইন, ১৯৯২",
+   "year": 1992,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-77",
+   "title": "The Stamp Act, 1899",
+   "year": 1899,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Woodburn"
+  },
+  {
+   "act_id": "act-print-770",
+   "title": "বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয় আইন, ১৯৯২",
+   "year": 1992,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-780",
+   "title": "The Bangladesh Jute Corporation (Repeal) Act, 1993",
+   "year": 1993,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-8",
+   "title": "The Bills of Lading Act, 1856",
+   "year": 1856,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Earl Canning (Charles Canning)"
+  },
+  {
+   "act_id": "act-print-80",
+   "title": "The Prisoners Act, 1900",
+   "year": 1900,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir John Woodburn"
+  },
+  {
+   "act_id": "act-print-803",
+   "title": "সংযুক্ত তহবিল (অগ্রিম মঞ্জুরী দান ও নির্দিষ্টকরণ) আইন, ১৯৯৬",
+   "year": 1996,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-820",
+   "title": "কর্মসংস্থান ব্যাংক আইন, ১৯৯৮",
+   "year": 1998,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-839",
+   "title": "নির্দিষ্টকরণ আইন, ২০০০",
+   "year": 2000,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Sheikh Hasina"
+  },
+  {
+   "act_id": "act-print-87",
+   "title": "The Explosive Substances Act, 1908",
+   "year": 1908,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Andrew Henderson Leith Fraser"
+  },
+  {
+   "act_id": "act-print-89",
+   "title": "The Ports Act, 1908",
+   "year": 1908,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Sir Andrew Henderson Leith Fraser"
+  },
+  {
+   "act_id": "act-print-9",
+   "title": "The Hindu Widow's Re-marriage Act, 1856",
+   "year": 1856,
+   "language": "english",
+   "govt_system": "Company Rule",
+   "regime_class": "colonial",
+   "period": "East India Company Rule",
+   "head_name": "Earl Canning (Charles Canning)"
+  },
+  {
+   "act_id": "act-print-917",
+   "title": "নির্দিষ্টকরণ (সম্পূরক) আইন, ২০০৪",
+   "year": 2004,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-934",
+   "title": "সার ব্যবস্থাপনা আইন, ২০০৬",
+   "year": 2006,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-942",
+   "title": "পাবলিক প্রকিউরমেন্ট আইন, ২০০৬",
+   "year": 2006,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-943",
+   "title": "বাংলাদেশ শ্রমিক কল্যাণ ফাউন্ডেশন আইন, ২০০৬",
+   "year": 2006,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-949",
+   "title": "কেবল টেলিভিশন নেটওয়ার্ক পরিচালনা আইন, ২০০৬",
+   "year": 2006,
+   "language": "bengali",
+   "govt_system": "Parliamentary Democracy",
+   "regime_class": "elected",
+   "period": "Democratic Restoration",
+   "head_name": "Khaleda Zia"
+  },
+  {
+   "act_id": "act-print-95",
+   "title": "The Mining Settlements Act, 1912",
+   "year": 1912,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Carmichael (Thomas Gibson-Carmichael)"
+  },
+  {
+   "act_id": "act-print-97",
+   "title": "The Official Trustees Act, 1913",
+   "year": 1913,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Carmichael (Thomas Gibson-Carmichael)"
+  },
+  {
+   "act_id": "act-print-98",
+   "title": "The Public Demands Recovery Act, 1913 (Bengal Act)",
+   "year": 1913,
+   "language": "english",
+   "govt_system": "British Colonial Rule",
+   "regime_class": "colonial",
+   "period": "British Crown Rule",
+   "head_name": "Lord Carmichael (Thomas Gibson-Carmichael)"
+  }
+ ]
+}

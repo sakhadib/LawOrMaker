@@ -1,0 +1,18 @@
+{
+ "model": "typesafe/jev-1.14",
+ "backend": "decisions",
+ "started": "2026-11-20T04:32:02",
+ "args": {
+  "model": "typesafe/jev-1.14",
+  "backend": null,
+  "workers": 32,
+  "exp": "E1,E2,E4,E5",
+  "limit": 5,
+  "native": false,
+  "max_retries": 6,
+  "timeout": 120
+ },
+ "n_acts": 5,
+ "n_tasks": 103,
+ "n_todo": 103
+}

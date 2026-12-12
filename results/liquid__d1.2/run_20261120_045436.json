@@ -1,0 +1,18 @@
+{
+ "model": "liquid/d1.2",
+ "backend": "decisions",
+ "started": "2026-11-20T04:54:36",
+ "args": {
+  "model": "liquid/d1.2",
+  "backend": null,
+  "workers": 32,
+  "exp": "E1,E2,E4,E5",
+  "limit": null,
+  "native": false,
+  "max_retries": 6,
+  "timeout": 120
+ },
+ "n_acts": 376,
+ "n_tasks": 7996,
+ "n_todo": 7996
+}
